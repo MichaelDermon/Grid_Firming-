@@ -1,2 +1,2 @@
-# Grid_Firming-
-Grid firming using BESS and a designed 1 MW AC PV park
+# Grid_Firming
+Grid firming using BESS and Designed 1 MW AC PV park
