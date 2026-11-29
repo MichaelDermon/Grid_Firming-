@@ -21,3 +21,12 @@ def pv_system(m_p_s, s_p_i, NOI): # m_p_s -> modules per string,
                                 )
         systems.append(sys_i)
     return(systems)
+
+
+def ModelChain(total_systems, location, pv_input):
+    mc_results = []
+    for sys_i in total_systems:
+        mc_i = pvlib.modelchain.ModelChain(system=sys_i, location=location, aoi_model="no_loss")
+        mc_i.run_model(pv_input)
+        mc_results.append(mc_i.results.ac)
+    return(mc_results)
